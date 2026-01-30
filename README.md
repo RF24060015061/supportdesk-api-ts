@@ -11,3 +11,4 @@ final step. All components are ready to be connected, and the next steps would b
 3. Test authentication and ticket endpoints
 
 
+# supportdesk-api-ts
